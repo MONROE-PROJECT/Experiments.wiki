@@ -6,8 +6,25 @@ Use [this script] to connect to tcp://172.17.0.1:5556 on the node.
 
 Each message sent over the ZMQ bus consists of a topic and a corresponding message identified by the DataId (+ DataVersion). 
 
-Example: TODO
-
+Example:
+```
+MONROE.META.NODE.SENSOR.cpu
+{
+    "user":"66341484",
+    "nice":"31318",
+    "system":"30287411",
+    "idle":"333730044",
+    "iowait":"7987339",
+    "irq":"0",
+    "softirq":"994583",
+    "steal":"0",
+    "guest":"0",
+    "SequenceNumber":1009,
+    "Timestamp":1471338420,
+    "DataVersion":1,
+    "DataId":"MONROE.META.NODE.SENSOR"
+}
+```
 The suffix of the topic is typically included as a field within the message. '''Topic''' is used for ZMQ subscriber filtering, while '''DataId (+ DataVersion)''' is used for database mapping and data grouping. The message stored in the database is identical to the ZMQ message (the topic is not stored in the database). 
 
 ===== Mandatory fields =====
