@@ -33,7 +33,7 @@ The suffix of the topic is typically included as a field within the message. '''
 The following tables describe an overview of the dataformat (DataId+DataVersion) of each message and the corresponding topic names. Each Topic name and Data ID begin with '''MONROE.META''' but is in the following tables, for brevity, replaced with a *. 
 
 
-===Current Data Format and Topics ====
+=== Current Data Format and Topics ===
 
 This table describes the currently distributed information via the ZMQ bus and stored in the database. 
 
