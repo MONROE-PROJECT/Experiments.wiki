@@ -28,10 +28,15 @@ MONROE.META.NODE.SENSOR.cpu
 The suffix of the topic is typically included as a field within the message. '''Topic''' is used for ZMQ subscriber filtering, while '''DataId (+ DataVersion)''' is used for database mapping and data grouping. The message stored in the database is identical to the ZMQ message (the topic is not stored in the database). 
 
 ===== Mandatory fields =====
-* The common fields: '''NodeId''', '''Timestamp''', '''DataId''', '''DataVersion''', '''SequenceNumber'''
+
+  * The common fields: '''NodeId''', '''Timestamp''', '''DataId''', '''DataVersion''', '''SequenceNumber'''
 
 The following tables describe an overview of the dataformat (DataId+DataVersion) of each message and the corresponding topic names. Each Topic name and Data ID begin with '''MONROE.META''' but is in the following tables, for brevity, replaced with a *. 
 
+===== Versions and changes =====
+
+  * DataVersion 1: Initial release
+  * DataVersion 2: Timestamp is changed from an integer (seconds) to a decimal number (microsecond precision). In the core tools, it is no longer the time of the event as reported by the hardware, but the time of the export by the metadata exporter.
 
 === Current Data Format and Topics ===
 
